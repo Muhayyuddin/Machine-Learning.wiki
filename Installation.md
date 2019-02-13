@@ -1,4 +1,3 @@
-# Installation
 This page will explain the Installation process of scikit-learn and other required packages using package manager. 
  
 **Install python**
