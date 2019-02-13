@@ -10,7 +10,7 @@ sudo apt install python3-pip
 ```
 **Install required packages**
 ```   
-sudo  pip3 install numpy
+sudo pip3 install numpy
 sudo pip3 install scipy
 sudo pip3 install pandas
 sudo pip3 install jupyter
